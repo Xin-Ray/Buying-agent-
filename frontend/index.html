@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping AI Agent</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Shopping AI Agent</h1>
+      <p class="subtitle">Add items, let AI find the best deals</p>
+    </header>
+
+    <section class="input-section">
+      <div class="input-row">
+        <input type="text" id="itemInput" placeholder="e.g. protein powder, blueberries, headphones..." autocomplete="off">
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Shopping List</h2>
+        <span id="itemCount" class="badge">0</span>
+      </div>
+      <ul id="shoppingList"></ul>
+      <button id="searchBtn" class="search-btn" disabled>Search All</button>
+    </section>
+
+    <section id="resultsSection" class="results-section hidden">
+      <h2>Results</h2>
+      <div id="resultsContainer"></div>
+    </section>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>AI Agent is analyzing your list...</p>
+    </div>
+
+    <div id="demoNotice" class="demo-notice hidden">
+      Running in demo mode — using mock classifications. Set OPENAI_API_KEY for full AI.
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

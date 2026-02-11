@@ -1,0 +1,254 @@
+{
+  "Amazon": [
+    {
+      "keywords": ["protein", "powder", "whey", "supplement"],
+      "product_name": "Optimum Nutrition Gold Standard 100% Whey Protein Powder",
+      "price": "$29.99",
+      "delivery": "Arrives Tomorrow",
+      "image": "https://placehold.co/200x200?text=Protein+Powder",
+      "link": "https://www.amazon.com/dp/B000QSNYGI"
+    },
+    {
+      "keywords": ["blueberry", "blueberries", "fruit", "berry", "berries"],
+      "product_name": "Fresh Organic Blueberries 1 Pint",
+      "price": "$4.99",
+      "delivery": "Arrives Tomorrow (Fresh)",
+      "image": "https://placehold.co/200x200?text=Blueberries",
+      "link": "https://www.amazon.com/fresh/blueberries"
+    },
+    {
+      "keywords": ["headphone", "headphones", "earphone", "earbuds", "airpods"],
+      "product_name": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+      "price": "$278.00",
+      "delivery": "Arrives in 2 days",
+      "image": "https://placehold.co/200x200?text=Sony+Headphones",
+      "link": "https://www.amazon.com/dp/B0BX2L8PBT"
+    },
+    {
+      "keywords": ["keyboard", "mechanical keyboard"],
+      "product_name": "Keychron K6 Wireless Mechanical Keyboard",
+      "price": "$69.99",
+      "delivery": "Arrives in 2 days",
+      "image": "https://placehold.co/200x200?text=Keyboard",
+      "link": "https://www.amazon.com/dp/B08B5WKR45"
+    },
+    {
+      "keywords": ["rice", "asian rice", "jasmine rice"],
+      "product_name": "Three Ladies Jasmine Rice 25 lbs",
+      "price": "$22.99",
+      "delivery": "Arrives in 3 days",
+      "image": "https://placehold.co/200x200?text=Jasmine+Rice",
+      "link": "https://www.amazon.com/dp/B00H2BFMJI"
+    },
+    {
+      "keywords": ["monitor", "display", "screen"],
+      "product_name": "Dell S2722QC 27-inch 4K USB-C Monitor",
+      "price": "$249.99",
+      "delivery": "Arrives in 2 days",
+      "image": "https://placehold.co/200x200?text=Dell+Monitor",
+      "link": "https://www.amazon.com/dp/B09DTDRJWP"
+    },
+    {
+      "keywords": ["jacket", "coat", "winter jacket"],
+      "product_name": "Columbia Men's Watertight II Rain Jacket",
+      "price": "$49.99",
+      "delivery": "Arrives in 3 days",
+      "image": "https://placehold.co/200x200?text=Jacket",
+      "link": "https://www.amazon.com/dp/B00LEH8JXC"
+    },
+    {
+      "keywords": ["vitamin", "vitamins", "multivitamin"],
+      "product_name": "Nature Made Multivitamin Tablets 300ct",
+      "price": "$16.49",
+      "delivery": "Arrives Tomorrow",
+      "image": "https://placehold.co/200x200?text=Vitamins",
+      "link": "https://www.amazon.com/dp/B004789DHA"
+    }
+  ],
+  "Walmart": [
+    {
+      "keywords": ["protein", "powder", "whey", "supplement"],
+      "product_name": "Equate Whey Protein Powder, Chocolate, 2 lb",
+      "price": "$18.98",
+      "delivery": "Pickup Today",
+      "image": "https://placehold.co/200x200?text=Equate+Protein",
+      "link": "https://www.walmart.com/ip/protein-powder"
+    },
+    {
+      "keywords": ["blueberry", "blueberries", "fruit", "berry", "berries"],
+      "product_name": "Great Value Frozen Blueberries 48oz",
+      "price": "$6.47",
+      "delivery": "Pickup Today",
+      "image": "https://placehold.co/200x200?text=Frozen+Blueberries",
+      "link": "https://www.walmart.com/ip/blueberries"
+    },
+    {
+      "keywords": ["rice", "asian rice", "jasmine rice"],
+      "product_name": "Great Value Jasmine Rice 20 lb",
+      "price": "$16.98",
+      "delivery": "Pickup Today",
+      "image": "https://placehold.co/200x200?text=Jasmine+Rice",
+      "link": "https://www.walmart.com/ip/jasmine-rice"
+    },
+    {
+      "keywords": ["vitamin", "vitamins", "multivitamin"],
+      "product_name": "Spring Valley Daily Multivitamin 250ct",
+      "price": "$9.98",
+      "delivery": "Pickup Today",
+      "image": "https://placehold.co/200x200?text=Vitamins",
+      "link": "https://www.walmart.com/ip/multivitamin"
+    },
+    {
+      "keywords": ["jacket", "coat", "winter jacket"],
+      "product_name": "Time and Tru Women's Puffer Jacket",
+      "price": "$25.00",
+      "delivery": "Arrives in 3 days",
+      "image": "https://placehold.co/200x200?text=Puffer+Jacket",
+      "link": "https://www.walmart.com/ip/puffer-jacket"
+    }
+  ],
+  "BestBuy": [
+    {
+      "keywords": ["headphone", "headphones", "earphone", "earbuds", "airpods"],
+      "product_name": "Apple AirPods Pro (2nd Generation)",
+      "price": "$189.99",
+      "delivery": "Available for Pickup",
+      "image": "https://placehold.co/200x200?text=AirPods+Pro",
+      "link": "https://www.bestbuy.com/site/airpods-pro"
+    },
+    {
+      "keywords": ["keyboard", "mechanical keyboard"],
+      "product_name": "Corsair K70 RGB PRO Mechanical Gaming Keyboard",
+      "price": "$129.99",
+      "delivery": "Ships in 1 day",
+      "image": "https://placehold.co/200x200?text=Corsair+K70",
+      "link": "https://www.bestbuy.com/site/corsair-k70"
+    },
+    {
+      "keywords": ["monitor", "display", "screen"],
+      "product_name": "LG 27\" UltraGear QHD Gaming Monitor",
+      "price": "$229.99",
+      "delivery": "Available for Pickup",
+      "image": "https://placehold.co/200x200?text=LG+Monitor",
+      "link": "https://www.bestbuy.com/site/lg-monitor"
+    },
+    {
+      "keywords": ["laptop", "computer", "notebook"],
+      "product_name": "MacBook Air 15\" M3 Chip 8GB 256GB",
+      "price": "$1,099.00",
+      "delivery": "Available for Pickup",
+      "image": "https://placehold.co/200x200?text=MacBook+Air",
+      "link": "https://www.bestbuy.com/site/macbook-air"
+    }
+  ],
+  "eBay": [
+    {
+      "keywords": ["headphone", "headphones", "earphone", "earbuds", "airpods"],
+      "product_name": "Sony WH-1000XM4 (Refurbished) Wireless Headphones",
+      "price": "$148.00",
+      "delivery": "Ships in 3-5 days",
+      "image": "https://placehold.co/200x200?text=Sony+XM4+Used",
+      "link": "https://www.ebay.com/itm/sony-xm4"
+    },
+    {
+      "keywords": ["keyboard", "mechanical keyboard"],
+      "product_name": "Custom Built 65% Mechanical Keyboard (Pre-owned)",
+      "price": "$45.00",
+      "delivery": "Ships in 2-4 days",
+      "image": "https://placehold.co/200x200?text=Custom+Keyboard",
+      "link": "https://www.ebay.com/itm/custom-keyboard"
+    },
+    {
+      "keywords": ["monitor", "display", "screen"],
+      "product_name": "Dell 27\" 4K Monitor (Open Box)",
+      "price": "$159.99",
+      "delivery": "Ships in 2-3 days",
+      "image": "https://placehold.co/200x200?text=Dell+Monitor+Used",
+      "link": "https://www.ebay.com/itm/dell-monitor"
+    },
+    {
+      "keywords": ["laptop", "computer", "notebook"],
+      "product_name": "MacBook Pro 14\" M2 Pro (Certified Refurbished)",
+      "price": "$1,299.00",
+      "delivery": "Ships in 1-3 days",
+      "image": "https://placehold.co/200x200?text=MacBook+Pro+Refurb",
+      "link": "https://www.ebay.com/itm/macbook-pro"
+    },
+    {
+      "keywords": ["jacket", "coat", "vintage"],
+      "product_name": "Vintage Levi's Denim Trucker Jacket",
+      "price": "$35.00",
+      "delivery": "Ships in 3-5 days",
+      "image": "https://placehold.co/200x200?text=Vintage+Jacket",
+      "link": "https://www.ebay.com/itm/vintage-jacket"
+    }
+  ],
+  "Facebook Marketplace": [
+    {
+      "keywords": ["headphone", "headphones", "earphone", "earbuds"],
+      "product_name": "Bose QC45 Noise Cancelling Headphones (Like New)",
+      "price": "$120.00",
+      "delivery": "Local Pickup",
+      "image": "https://placehold.co/200x200?text=Bose+QC45",
+      "link": "https://www.facebook.com/marketplace"
+    },
+    {
+      "keywords": ["keyboard", "mechanical keyboard"],
+      "product_name": "Logitech MX Keys Wireless Keyboard (Used)",
+      "price": "$40.00",
+      "delivery": "Local Pickup",
+      "image": "https://placehold.co/200x200?text=MX+Keys",
+      "link": "https://www.facebook.com/marketplace"
+    },
+    {
+      "keywords": ["laptop", "computer", "notebook"],
+      "product_name": "Dell XPS 13 Laptop 16GB RAM (Used)",
+      "price": "$450.00",
+      "delivery": "Local Pickup",
+      "image": "https://placehold.co/200x200?text=Dell+XPS+13",
+      "link": "https://www.facebook.com/marketplace"
+    }
+  ],
+  "Weee": [
+    {
+      "keywords": ["rice", "asian rice", "jasmine rice", "basmati"],
+      "product_name": "Kokuho Rose Rice 15 lb",
+      "price": "$18.99",
+      "delivery": "Next-Day Delivery",
+      "image": "https://placehold.co/200x200?text=Kokuho+Rice",
+      "link": "https://www.sayweee.com/rice"
+    },
+    {
+      "keywords": ["noodle", "noodles", "ramen", "udon", "instant noodle"],
+      "product_name": "Nongshim Shin Ramyun 20-Pack",
+      "price": "$16.99",
+      "delivery": "Next-Day Delivery",
+      "image": "https://placehold.co/200x200?text=Shin+Ramyun",
+      "link": "https://www.sayweee.com/noodles"
+    },
+    {
+      "keywords": ["tofu", "soy", "bean curd"],
+      "product_name": "House Foods Premium Tofu Firm 19oz",
+      "price": "$2.49",
+      "delivery": "Next-Day Delivery",
+      "image": "https://placehold.co/200x200?text=Tofu",
+      "link": "https://www.sayweee.com/tofu"
+    },
+    {
+      "keywords": ["dumpling", "dumplings", "gyoza", "wonton"],
+      "product_name": "Bibigo Chicken & Vegetable Dumplings 24oz",
+      "price": "$8.99",
+      "delivery": "Next-Day Delivery",
+      "image": "https://placehold.co/200x200?text=Dumplings",
+      "link": "https://www.sayweee.com/dumplings"
+    },
+    {
+      "keywords": ["soy sauce", "sauce", "asian sauce", "sesame oil"],
+      "product_name": "Kikkoman Soy Sauce 20 fl oz",
+      "price": "$3.99",
+      "delivery": "Next-Day Delivery",
+      "image": "https://placehold.co/200x200?text=Soy+Sauce",
+      "link": "https://www.sayweee.com/soy-sauce"
+    }
+  ]
+}

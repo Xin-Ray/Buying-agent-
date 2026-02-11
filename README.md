@@ -3,10 +3,14 @@
 > A Personal Consumption Agent that goes beyond price comparison.
 > This is not a shopping list app — it's a **Shopping Operating System**.
 
+**MVP v0.1 is live.** See [USAGE.md](USAGE.md) for setup and running instructions.
+
 ---
 
 ## Table of Contents
 
+- [Project Structure](#project-structure)
+- [Quick Start](#quick-start)
 - [Document 1: MVP Product Specification (v0.1)](#document-1-mvp-product-specification-v01)
   - [Objective](#objective)
   - [Core Principles](#core-principles)
@@ -25,6 +29,50 @@
   - [Second-Hand Platform Integration](#second-hand-platform-integration)
   - [Full Architecture](#full-architecture)
   - [Product Positioning](#product-positioning)
+
+---
+
+## Project Structure
+
+```
+├── README.md                          # Product documentation (this file)
+├── USAGE.md                           # Setup & running guide
+├── requirements.txt                   # Python dependencies
+├── .env.example                       # Environment variable template
+│
+├── backend/
+│   ├── main.py                        # FastAPI entry point
+│   ├── config.py                      # Settings (API key, model, demo mode)
+│   ├── models/
+│   │   └── schemas.py                 # Pydantic request/response models
+│   ├── agent/
+│   │   ├── classifier.py              # Step 1: GPT item classification
+│   │   ├── platform_selector.py       # Step 2: GPT platform selection
+│   │   ├── product_searcher.py        # Step 3: Mock product search
+│   │   └── orchestrator.py            # Pipeline coordinator (Steps 1→4)
+│   ├── routers/
+│   │   └── shopping.py                # POST /api/search endpoint
+│   └── data/
+│       └── mock_products.json         # Mock product catalog
+│
+└── frontend/
+    ├── index.html                     # Single-page app
+    ├── styles.css                     # iOS Reminders-inspired UI
+    └── app.js                         # Client-side logic
+```
+
+---
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env                   # optional: add your OPENAI_API_KEY
+uvicorn backend.main:app --reload
+# Open http://localhost:8000
+```
+
+Works out of the box in **demo mode** (no API key needed). Add `OPENAI_API_KEY` in `.env` for real GPT classification.
 
 ---
 
@@ -383,9 +431,22 @@ Three core capabilities:
 
 ---
 
-## Next Steps
+## Implementation Status
+
+### v0.1 MVP (Completed)
+
+- [x] FastAPI backend with Agent pipeline
+- [x] GPT-powered item classification (with demo fallback)
+- [x] GPT-powered platform selection (with demo fallback)
+- [x] Mock product search across 6 platforms
+- [x] iOS Reminders-style frontend
+- [x] Structured JSON API (`POST /api/search`)
+- [x] Demo mode (works without API key)
+
+### Next Steps
 
 - [ ] Database schema design
-- [ ] Agent prompt templates
-- [ ] v0.1 technical task breakdown
+- [ ] Replace mock data with real API integrations (Amazon, Walmart, etc.)
+- [ ] Agent prompt templates refinement
+- [ ] User authentication
 - [ ] Commercialization path analysis
